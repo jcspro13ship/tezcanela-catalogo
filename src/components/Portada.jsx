@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react'
 import { EMPRESA, VIDEO_PORTADA, VIDEO_PORTADA_IMAGEN } from '../config'
 
-// Bloque de bienvenida arriba del catálogo: video (si hay) y texto de presentación.
+// Bloque de bienvenida: video (si hay) y texto de presentación.
 export default function Portada() {
   const video = useRef(null)
   const [conSonido, setConSonido] = useState(false)

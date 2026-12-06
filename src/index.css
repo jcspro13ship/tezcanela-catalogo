@@ -1033,26 +1033,22 @@ main {
   border-radius: 10px;
   overflow: hidden;
   background: var(--negro);
-  margin: 0 auto 1.5rem;
-  width: fit-content;
-  max-width: 100%;
+  margin: 0 0 1.5rem;
 }
 
 .portada-video video {
   display: block;
-  /* video vertical: se ve completo y centrado, sin recortes */
-  width: auto;
-  max-width: 100%;
+  width: 100%;
   height: auto;
-  max-height: 72vh;
-  margin: 0 auto;
+  /* video horizontal: se reserva el espacio antes de que cargue */
+  aspect-ratio: 16 / 9;
   object-fit: contain;
 }
 
 .portada-sonido {
   position: absolute;
-  right: 0.75rem;
-  bottom: 0.75rem;
+  left: 0.6rem;
+  bottom: 0.6rem;
   border: 1px solid rgba(255, 255, 255, 0.7);
   background: rgba(0, 0, 0, 0.55);
   color: var(--blanco);
@@ -1087,4 +1083,37 @@ main {
   .portada-texto .portada-destacado {
     font-size: 1.2rem;
   }
+}
+
+/* Inicio */
+.inicio-accion {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+/* Botón flotante de WhatsApp (ayuda) */
+.whatsapp-flotante {
+  position: fixed;
+  right: 1rem;
+  bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  background: #25d366;
+  color: var(--blanco);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+  z-index: 30; /* por debajo de la ventana de compartir (40) */
+}
+
+.whatsapp-flotante:hover {
+  filter: brightness(0.95);
+}
+
+/* Espacio al final para que el botón flotante no tape el pie de página */
+.footer {
+  padding-bottom: 5.5rem;
 }

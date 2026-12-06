@@ -18,17 +18,17 @@ export const CLOUDINARY_UPLOAD_URL =
 export const EMPRESA = {
   nombre: 'Tez Canela',
   eslogan: 'Moda que refleja tu esencia',
-  // Texto de presentación que aparece arriba del catálogo (cada elemento es un párrafo).
+  // Texto de presentación de la pestaña de Inicio (cada elemento es un párrafo).
   presentacion: [
     'En Tez Canela somos buscadores de la esencia de la mujer vallecaucana.',
     'Desde hace 33 años, somos inspiración, seguridad y confianza para la mujer, exaltando su clase, su elegancia y belleza.',
   ],
 }
 
-// Video de portada del catálogo (dirección de Cloudinary). Vacío = sin video.
+// Video de la pestaña de Inicio (dirección de Cloudinary). Vacío = sin video.
 // Se reproduce solo, sin sonido y en bucle; la persona puede activar el sonido.
-// Original: "Video Inicio.mov" (vertical 1080x1920, 22 s, 32 MB, HEVC). Cloudinary lo entrega
-// convertido a MP4 H.264 de 720 px (~6 MB), que se reproduce en todos los celulares y navegadores.
+// Original: "Video inicio2.MOV" (horizontal 1920x1080, 8,6 s, 12 MB). Cloudinary lo entrega
+// como MP4 H.264 de 1280 px (~1,4 MB). Si cambia la forma del video, ajustar .portada-video en index.css.
 const VIDEO_BASE = 'https://res.cloudinary.com/sa0ainfh/video/upload'
-export const VIDEO_PORTADA = `${VIDEO_BASE}/w_720,q_auto:eco,vc_h264,ac_aac/v1795783308/tezcanela/portada_inicio.mp4`
-export const VIDEO_PORTADA_IMAGEN = `${VIDEO_BASE}/so_1,w_720,q_auto/v1795783308/tezcanela/portada_inicio.jpg` // se ve mientras carga
+export const VIDEO_PORTADA = `${VIDEO_BASE}/w_1280,q_auto:eco,vc_h264,ac_aac/v1796581809/tezcanela/portada_inicio2.mp4`
+export const VIDEO_PORTADA_IMAGEN = `${VIDEO_BASE}/so_6,w_1280,q_auto/v1796581809/tezcanela/portada_inicio2.jpg` // se ve mientras carga

@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { Routes, Route, Navigate, useNavigate } from 'react-router-dom'
 import Layout from './components/Layout'
+import Inicio from './pages/Inicio'
 import Catalogo from './pages/Catalogo'
 import ProductoDetalle from './pages/ProductoDetalle'
 import Carrito from './pages/Carrito'
@@ -57,7 +58,7 @@ export default function App() {
       <CartProvider>
         <Routes>
           <Route path="/" element={<Layout />}>
-            <Route index element={<Navigate to="/catalogo" replace />} />
+            <Route index element={<Inicio />} />
             <Route path="catalogo" element={<Catalogo />} />
             <Route path="producto/:id" element={<ProductoDetalle />} />
             <Route path="carrito" element={<Carrito />} />
